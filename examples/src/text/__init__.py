@@ -27,6 +27,7 @@ from .get_effective_values import get_effective_values
 from .get_fonts_folder import get_fonts_folder
 from .get_fonts_slide_substitution import get_fonts_slide_substitution
 from .get_placeholder_text_example import get_placeholder_text_example
+from .get_text_rect_example import get_text_rect_example
 from .get_text_style_effective_data import get_text_style_effective_data
 from .get_text_from_smart_art_node import get_text_from_smart_art_node
 from .get_text_style_effective_data import get_text_style_effective_data
@@ -47,6 +48,7 @@ from .paragraph_bullets import paragraph_bullets
 from .paragraph_indent import paragraph_indent
 from .paragraphs_alignment import paragraphs_alignment
 from .portion_get_rect import portion_get_rect
+from .prefer_registered_fonts_over_embedded import prefer_registered_fonts_over_embedded
 from .render_paragraph_example import render_paragraph_example
 from .rendering_with_fallback_font import rendering_with_fallback_font
 from .replace_fonts_explicitly import replace_fonts_explicitly
@@ -103,6 +105,7 @@ def run_text_examples(global_opts):
     get_placeholder_text_example()
     get_text_style_effective_data(global_opts)
     get_text_from_smart_art_node(global_opts)
+    get_text_rect_example(global_opts)
     get_text_style_effective_data(global_opts)
     highlight_text(global_opts)
     highlight_text_using_regex(global_opts)
@@ -121,6 +124,7 @@ def run_text_examples(global_opts):
     paragraph_indent(global_opts)
     paragraphs_alignment(global_opts)
     portion_get_rect(global_opts)
+    prefer_registered_fonts_over_embedded(global_opts)
     render_paragraph_example(global_opts)
     rendering_with_fallback_font(global_opts)
     replace_fonts_explicitly(global_opts)

@@ -8,6 +8,8 @@ from .animating_series import charts_animating_series
 from .animating_series_elements import charts_animating_series_elements
 from .automatic_chart_series_color import charts_automatic_chart_series_color
 from .box_chart import charts_box_chart
+from .cached_chart_value_example import charts_cached_chart_value_example
+from .cached_value_example import charts_cached_value_example
 from .calculate_formulas import charts_calculate_formulas
 from .change_chart_category_axis import charts_change_chart_category_axis
 from .change_color_of_categories import charts_change_color_of_categories
@@ -43,6 +45,7 @@ from .hide_information_from_chart import charts_hide_information_from_chart
 from .histogram_chart import charts_histogram_chart
 from .importing_charts_from_excel_example import charts_importing_charts_from_excel_example
 from .invert_if_negative_for_individual_series import charts_series_invert_if_negative
+from .label_shape_type_example import charts_label_shape_type_example
 from .map_chart import charts_map_chart
 from .multi_category_chart import charts_multi_category_chart
 from .normal_charts import charts_normal_charts
@@ -50,6 +53,7 @@ from .number_format import charts_number_format
 from .organization_chart import charts_organization_chart
 from .pie_chart import charts_pie_chart
 from .radar_chart_creating import charts_radar_chart
+from .refresh_data_example import charts_refresh_data_example
 from .scattered_chart import charts_scattered_chart
 from .second_plot_options_for_charts import charts_second_plot_options
 from .set_automatic_series_fill_color import charts_set_automatic_series_fill_color
@@ -97,6 +101,8 @@ def run_charts_examples(global_opts):
     charts_animating_series_elements(global_opts)
     charts_automatic_chart_series_color(global_opts)
     charts_box_chart(global_opts)
+    charts_cached_chart_value_example(global_opts)
+    charts_cached_value_example(global_opts)
     charts_calculate_formulas(global_opts)
     charts_change_chart_category_axis(global_opts)
     charts_change_color_of_categories(global_opts)
@@ -131,6 +137,7 @@ def run_charts_examples(global_opts):
     charts_histogram_chart(global_opts)
     charts_importing_charts_from_excel_example(global_opts)
     charts_series_invert_if_negative(global_opts)
+    charts_label_shape_type_example(global_opts)
     charts_map_chart(global_opts)
     charts_multi_category_chart(global_opts)
     charts_normal_charts(global_opts)
@@ -138,6 +145,7 @@ def run_charts_examples(global_opts):
     charts_organization_chart(global_opts)
     charts_pie_chart(global_opts)
     charts_radar_chart(global_opts)
+    charts_refresh_data_example(global_opts)
     charts_scattered_chart(global_opts)
     charts_second_plot_options(global_opts)
     charts_set_automatic_series_fill_color(global_opts)
